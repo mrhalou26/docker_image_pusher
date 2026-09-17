@@ -1,3 +1,1 @@
-#--platform=linux/arm64 postgres:17
-#kubesphere/kube-state-metrics:v2.15.0
-node:20-alpine
+--platform=linux/arm64 onlyoffice/documentserver:latest
