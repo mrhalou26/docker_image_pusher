@@ -1,1 +1,1 @@
---platform=linux/arm64 onlyoffice/documentserver:latest
+--platform=linux/arm64 mongo:8.0
